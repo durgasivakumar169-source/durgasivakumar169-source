@@ -69,7 +69,7 @@ A participant in She Spark Hackathon 2026.
 
 ### 🐍 Python Programming
 
-📄 [View Python Completion Certificate](./python-completion-certificate.pdf)
+📄 [View Python Completion Certificate](./python-completion-certificate.pdf.pdf)
 
 **Status:** Completed
 
