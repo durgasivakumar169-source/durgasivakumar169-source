@@ -63,7 +63,7 @@ More projects coming soon!
 
 A participant in She Spark Hackathon 2026.
 
-<!-- Your badge image will be added here -->
+![She Spark Hackathon 2026 Participant](./Participant%20-%20She%20Spark%20Hackathon%202026.png)
 
 ---
 
